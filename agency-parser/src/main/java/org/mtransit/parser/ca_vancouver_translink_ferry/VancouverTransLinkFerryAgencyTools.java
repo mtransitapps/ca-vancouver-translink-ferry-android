@@ -34,12 +34,6 @@ public class VancouverTransLinkFerryAgencyTools extends DefaultAgencyTools {
 		return "TransLink";
 	}
 
-	@NotNull
-	@Override
-	public Integer getAgencyRouteType() {
-		return MAgency.ROUTE_TYPE_FERRY;
-	}
-
 	@Override
 	public boolean defaultRouteIdEnabled() {
 		return true;
@@ -69,17 +63,7 @@ public class VancouverTransLinkFerryAgencyTools extends DefaultAgencyTools {
 		return true;
 	}
 
-	private static final String AGENCY_COLOR_BLUE = "0761A5"; // BLUE (merge)
-
-	private static final String AGENCY_COLOR = AGENCY_COLOR_BLUE;
-
 	private static final String SEABUS_COLOR = "82695E"; // (from PDF)
-
-	@NotNull
-	@Override
-	public String getAgencyColor() {
-		return AGENCY_COLOR;
-	}
 
 	@Nullable
 	@Override
